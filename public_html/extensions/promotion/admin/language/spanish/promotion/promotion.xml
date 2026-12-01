@@ -1,0 +1,391 @@
+<?xml version="1.0"?>
+<definitions>
+	<definition>
+		<key>promotion_name</key>
+		<value><![CDATA[Flexy Promociones]]></value>
+	</definition>
+	<definition>
+		<key>total_name</key>
+		<value><![CDATA[Flexy Promociones Total]]></value>
+	</definition>
+	<definition>
+		<key>promotion_status</key>
+		<value><![CDATA[Estado]]></value>
+	</definition>
+	<definition>
+		<key>promotion_cart</key>
+		<value><![CDATA[Realizar promociones en la compra Atención al cliente]]></value>
+	</definition>
+	<definition>
+		<key>promotion_note</key>
+		<value><![CDATA[Con esta extensión se pueden crear nuevas promociones para sus clientes. Ir al menú <a href="#admin#rt=sale/promotion">Promociones Flexy </a> para hacer esto ahora. Asimismo, no se olvide activar extensión <a href="#admin#rt=total/promotion_total">Promociones Flexy total </a><br>Importante! Promociones orden cálculo total de los totales de extensión deben ser después de subtotal. Cálculo Subtotal debe preceder este cálculo total de la extensión. Marque esta en extensiones de ajustes totales.]]></value>
+	</definition>
+	<definition>
+		<key>column_name</key>
+		<value><![CDATA[ Nombre ]]></value>
+	</definition>
+	<definition>
+		<key>column_priority</key>
+		<value><![CDATA[ Prioridad ]]></value>
+	</definition>
+	<definition>
+		<key>column_status</key>
+		<value><![CDATA[ Estado ]]></value>
+	</definition>
+	<definition>
+		<key>column_daterange</key>
+		<value><![CDATA[ Rango de fechas ]]></value>
+	</definition>
+	<definition>
+		<key>column_update_date</key>
+		<value><![CDATA[ Actualizado ]]></value>
+	</definition>
+	<definition>
+		<key>text_create</key>
+		<value><![CDATA[ Crear Nueva Promoción ]]></value>
+	</definition>
+	<definition>
+		<key>text_general</key>
+		<value><![CDATA[ General ]]></value>
+	</definition>
+	<definition>
+		<key>text_conditions</key>
+		<value><![CDATA[ Condiciones ]]></value>
+	</definition>
+	<definition>
+		<key>text_bonuses</key>
+		<value><![CDATA[ Bonos ]]></value>
+	</definition>
+	<definition>
+		<key>text_product_promotion</key>
+		<value><![CDATA[ Nivel de producto ]]></value>
+	</definition>
+	<definition>
+		<key>text_global_promotion</key>
+		<value><![CDATA[ Nivel Global ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_type</key>
+		<value><![CDATA[ Tipo: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_name</key>
+		<value><![CDATA[ Nombre: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_priority</key>
+		<value><![CDATA[ Prioridad: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_description_short</key>
+		<value><![CDATA[ Breve Descripción: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_description</key>
+		<value><![CDATA[ Descripción detallada: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_stop</key>
+		<value><![CDATA[ Deje de otras normas: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_promotion_daterange</key>
+		<value><![CDATA[ Fechas de inicio y fin: ]]></value>
+	</definition>
+	<definition>
+		<key>text_all</key>
+		<value><![CDATA[ Todos ]]></value>
+	</definition>
+	<definition>
+		<key>text_any</key>
+		<value><![CDATA[ Cualquier ]]></value>
+	</definition>
+	<definition>
+		<key>text_if_1</key>
+		<value><![CDATA[ Si ]]></value>
+	</definition>
+	<definition>
+		<key>text_if_2</key>
+		<value><![CDATA[ de estas condiciones son ]]></value>
+	</definition>
+	<definition>
+		<key>text_true</key>
+		<value><![CDATA[ Verdadero ]]></value>
+	</definition>
+	<definition>
+		<key>text_false</key>
+		<value><![CDATA[ Falso ]]></value>
+	</definition>
+	<definition>
+		<key>text_product_price</key>
+		<value><![CDATA[ Producto Precio ]]></value>
+	</definition>
+	<definition>
+		<key>entry_products</key>
+		<value><![CDATA[ Productos: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_product_quantity</key>
+		<value><![CDATA[ Cantidad en el carrito: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_product_price</key>
+		<value><![CDATA[ Producto Precio: ]]></value>
+	</definition>
+	<definition>
+		<key>text_equal</key>
+		<value><![CDATA[ igual ]]></value>
+	</definition>
+	<definition>
+		<key>text_not_equal</key>
+		<value><![CDATA[ no igual ]]></value>
+	</definition>
+	<definition>
+		<key>text_equal_or_less</key>
+		<value><![CDATA[ igual o menor ]]></value>
+	</definition>
+	<definition>
+		<key>text_equal_or_greater</key>
+		<value><![CDATA[ igual o mayor ]]></value>
+	</definition>
+	<definition>
+		<key>text_less</key>
+		<value><![CDATA[ menos ]]></value>
+	</definition>
+	<definition>
+		<key>text_greater</key>
+		<value><![CDATA[ mayor ]]></value>
+	</definition>
+	<definition>
+		<key>text_categories</key>
+		<value><![CDATA[ Categorías ]]></value>
+	</definition>
+	<definition>
+		<key>entry_categories</key>
+		<value><![CDATA[ Categorías: ]]></value>
+	</definition>
+	<definition>
+		<key>text_brands</key>
+		<value><![CDATA[ Marcas ]]></value>
+	</definition>
+	<definition>
+		<key>entry_brands</key>
+		<value><![CDATA[ Marcas: ]]></value>
+	</definition>
+	<definition>
+		<key>text_in</key>
+		<value><![CDATA[ en ]]></value>
+	</definition>
+	<definition>
+		<key>text_in_comma</key>
+		<value><![CDATA[ en (separadas por comas) ]]></value>
+	</definition>
+	<definition>
+		<key>text_not_in</key>
+		<value><![CDATA[ no en ]]></value>
+	</definition>
+	<definition>
+		<key>text_not_in_comma</key>
+		<value><![CDATA[ no en (separadas por comas)]]></value>
+	</definition>
+	<definition>
+		<key>text_products</key>
+		<value><![CDATA[ Productos ]]></value>
+	</definition>
+	<definition>
+		<key>text_product_option</key>
+		<value><![CDATA[ Opciones del producto ]]></value>
+	</definition>
+	<definition>
+		<key>text_customers</key>
+		<value><![CDATA[ Clientes ]]></value>
+	</definition>
+	<definition>
+		<key>entry_customers</key>
+		<value><![CDATA[ Clientes: ]]></value>
+	</definition>
+	<definition>
+		<key>text_customer_groups</key>
+		<value><![CDATA[ Grupos de clientes ]]></value>
+	</definition>
+	<definition>
+		<key>entry_customer_groups</key>
+		<value><![CDATA[ Grupos de clientes: ]]></value>
+	</definition>
+	<definition>
+		<key>text_customer_country</key>
+		<value><![CDATA[ Cliente País ]]></value>
+	</definition>
+	<definition>
+		<key>entry_customer_country</key>
+		<value><![CDATA[ Cliente País: ]]></value>
+	</definition>
+	<definition>
+		<key>text_customer_zone</key>
+		<value><![CDATA[ Zona de Cliente ]]></value>
+	</definition>
+	<definition>
+		<key>text_customer_postcode</key>
+		<value><![CDATA[ Cliente Zip/Código Postal ]]></value>
+	</definition>
+	<definition>
+		<key>entry_customer_postcode</key>
+		<value><![CDATA[ Cliente Zip/Código Postal: ]]></value>
+	</definition>
+	<definition>
+		<key>text_contain</key>
+		<value><![CDATA[ contener ]]></value>
+	</definition>
+	<definition>
+		<key>text_not_contain</key>
+		<value><![CDATA[ no contiene ]]></value>
+	</definition>
+	<definition>
+		<key>entry_order_subtotal</key>
+		<value><![CDATA[ Order Subtotal: ]]></value>
+	</definition>
+	<definition>
+		<key>text_order_subtotal</key>
+		<value><![CDATA[ Order Subtotal ]]></value>
+	</definition>
+	<definition>
+		<key>text_order_product_count</key>
+		<value><![CDATA[ Total de productos en el carrito ]]></value>
+	</definition>
+	<definition>
+		<key>entry_order_product_count</key>
+		<value><![CDATA[ Total de productos en el carrito: ]]></value>
+	</definition>
+	<definition>
+		<key>text_order_product_weight</key>
+		<value><![CDATA[ Productos de peso total en la cesta ]]></value>
+	</definition>
+	<definition>
+		<key>entry_order_product_weight</key>
+		<value><![CDATA[ Productos de peso total en la cesta: ]]></value>
+	</definition>
+	<definition>
+		<key>text_payment_method</key>
+		<value><![CDATA[ Forma de pago ]]></value>
+	</definition>
+	<definition>
+		<key>entry_payment_method</key>
+		<value><![CDATA[ Forma de pago: ]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping_method</key>
+		<value><![CDATA[ Método de envío ]]></value>
+	</definition>
+	<definition>
+		<key>entry_shipping_method</key>
+		<value><![CDATA[ Método de envío: ]]></value>
+	</definition>
+	<definition>
+		<key>text_coupon_code</key>
+		<value><![CDATA[ Código de cupón ]]></value>
+	</definition>
+	<definition>
+		<key>entry_coupon_code</key>
+		<value><![CDATA[ Código de cupón: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_condition_object</key>
+		<value><![CDATA[ Agregar condición: ]]></value>
+	</definition>
+	<definition>
+		<key>entry_bonus_object</key>
+		<value><![CDATA[ Añadir Bonus: ]]></value>
+	</definition>
+	<definition>
+		<key>text_order_discount</key>
+		<value><![CDATA[ Orden Descuento ]]></value>
+	</definition>
+	<definition>
+		<key>entry_order_discount</key>
+		<value><![CDATA[ Orden Descuento: ]]></value>
+	</definition>
+	<definition>
+		<key>text_by_prc</key>
+		<value><![CDATA[ por el porcentaje del precio original ]]></value>
+	</definition>
+	<definition>
+		<key>text_to_prc</key>
+		<value><![CDATA[ al porcentaje del precio original ]]></value>
+	</definition>
+	<definition>
+		<key>text_by_fixed</key>
+		<value><![CDATA[ por monto fijo ]]></value>
+	</definition>
+	<definition>
+		<key>text_to_fixed</key>
+		<value><![CDATA[ al importe fijado ]]></value>
+	</definition>
+	<definition>
+		<key>text_free_shipping</key>
+		<value><![CDATA[ Envío Gratis ]]></value>
+	</definition>
+	<definition>
+		<key>entry_free_shipping</key>
+		<value><![CDATA[ Envío Gratis: ]]></value>
+	</definition>
+	<definition>
+		<key>text_free_products</key>
+		<value><![CDATA[ Productos Gratuitos ]]></value>
+	</definition>
+	<definition>
+		<key>entry_free_products</key>
+		<value><![CDATA[ Productos Gratuitos: ]]></value>
+	</definition>
+	<definition>
+		<key>text_gift_products</key>
+		<value><![CDATA[ Productos de Regalo ]]></value>
+	</definition>
+	<definition>
+		<key>entry_gift_products</key>
+		<value><![CDATA[ Productos de Regalo: ]]></value>
+	</definition>
+	<definition>
+		<key>text_discount_products</key>
+		<value><![CDATA[ Los Productos con Descuento ]]></value>
+	</definition>
+	<definition>
+		<key>entry_discount_products</key>
+		<value><![CDATA[ Los Productos con Descuento: ]]></value>
+	</definition>
+	<definition>
+		<key>text_success_edit</key>
+		<value><![CDATA[ Éxito: Su promoción ha modificado correctamente.]]></value>
+	</definition>
+	<definition>
+		<key>text_success_create</key>
+		<value><![CDATA[ Éxito: Nueva promoción creado con éxito. Ahora es necesario establecer las condiciones y bonificaciones para ello. ]]></value>
+	</definition>
+	<definition>
+		<key>error_empty</key>
+		<value><![CDATA[Por favor, rellene todos los campos obligatorios!]]></value>
+	</definition>
+	<definition>
+		<key>text_promotion_total</key>
+		<value><![CDATA[Promotion]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Status]]></value>
+	</definition>
+	<definition>
+		<key>entry_status</key>
+		<value><![CDATA[Estado:]]></value>
+	</definition>
+	<definition>
+		<key>entry_sort_order</key>
+		<value><![CDATA[Orden de Clasificación:]]></value>
+	</definition>
+	<definition>
+		<key>entry_calculation_order</key>
+		<value><![CDATA[Cálculo Orden:]]></value>
+	</definition>
+	<definition>
+		<key>promotion_no_expiration</key>
+		<value><![CDATA[Sin fecha de caducidad]]></value>
+	</definition>
+</definitions>
