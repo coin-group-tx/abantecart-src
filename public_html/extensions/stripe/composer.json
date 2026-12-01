@@ -1,5 +1,0 @@
-{
-    "require": {
-        "stripe/stripe-php": "v19.4.0"
-    }
-}

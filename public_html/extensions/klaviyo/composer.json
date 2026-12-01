@@ -1,0 +1,11 @@
+{
+  "authors": [
+    {
+      "name": "abolabo"
+    }
+  ],
+  "require": {
+    "psr/http-message": "^1.1",
+    "klaviyo/api": "17.0.0"
+  }
+}

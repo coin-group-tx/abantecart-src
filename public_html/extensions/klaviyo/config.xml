@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+    <id>klaviyo</id>
+    <version>1.0.0</version>
+    <type>extension</type>
+    <category>MailApi</category>
+    <cartversions>
+        <item>1.4.4</item>
+    </cartversions>
+    <priority>10</priority>
+    <settings>
+        <item id="klaviyo_status">
+            <type>checkbox</type>
+            <default_value>0</default_value>
+        </item>
+        <item id="klaviyo_api_key">
+            <type required="true">input</type>
+            <default_value>***********</default_value>
+        </item>
+        <item id="klaviyo_driver_classname">
+            <type>hidden</type>
+            <default_value>KlaviyoDriver</default_value>
+        </item>
+        <item id="klaviyo_public_key">
+            <type>input</type>
+        </item>
+        <item id="klaviyo_metric_prefix">
+            <type required="true">input</type>
+            <default_value>MyStore_</default_value>
+        </item>
+        <item id="klaviyo_upload_metrics">
+            <type>html_template</type>
+            <template>responses/extension/klaviyo_upload.tpl</template>
+        </item>
+    </settings>
+    <install>
+        <sql>install.sql</sql>
+        <trigger>install.php</trigger>
+    </install>
+    <uninstall>
+        <sql>uninstall.sql</sql>
+        <trigger>uninstall.php</trigger>
+    </uninstall>
+</extension>

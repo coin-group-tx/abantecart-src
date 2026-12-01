@@ -1,0 +1,12 @@
+1. Require paid plan.
+2. upload email templates and metrics from settings page (see button Upload metrics).
+3. Create new Flow on Klaviyo side. Trigger - choose metric from Custom API section.
+4. Add email block. Select a newly uploaded template for it.
+5. Select checkbox Transactional email type and click submit for review.
+
+NOTE: template have two views! HTML and Plain text. Check the syntax in the both
+In the profile settings need to uncheck "Skip transactional emails" On the email settings tab.
+All dynamic variables must have "event" as parent json object. Example: event.order_id
+
+
+

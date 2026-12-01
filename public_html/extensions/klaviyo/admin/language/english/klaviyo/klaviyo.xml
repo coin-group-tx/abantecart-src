@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions>
+    <definition>
+        <key>klaviyo_name</key>
+        <value><![CDATA[Klaviyo Integration]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_public_key</key>
+        <value><![CDATA[Public API Key]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_api_key</key>
+        <value><![CDATA[Private API Key (pk_****)]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_metric_prefix</key>
+        <value><![CDATA[Prefix of Metrics names<span class="help">You should use only letters, numbers, and underscores as a prefix to group events by site.</span>]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_upload_metrics</key>
+        <value><![CDATA[Upload Custom API Metrics<span class="help">New Custom Metrics will be created with name based on prefix and templates Text ID (see Design/email Templates))</span>]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_text_upload_metrics</key>
+        <value><![CDATA[Upload]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_upload_success</key>
+        <value><![CDATA[Klaviyo Events and template successfully created.]]></value>
+    </definition>
+    <definition>
+        <key>klaviyo_template_id</key>
+        <value><![CDATA[Klaviyo template ID]]></value>
+    </definition>
+</definitions>
